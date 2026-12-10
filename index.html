@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Learn Piano</title>
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <h2>Learn Piano</h2>
+            <div class="column volume-slider">
+                <span>Volume</span>
+                <input type="range" min="0" max="1" step="any" value="0.5">
+            </div>
+            <div class="column keys-checkbox">
+                <span>Show Keys</span>
+                <input type="checkbox" checked>
+            </div>
+        </header>
+
+        <section class="lesson-panel">
+            <div class="mode-tabs">
+                <button class="mode-btn on" data-mode="lesson">Lessons</button>
+                <button class="mode-btn" data-mode="quiz">Note quiz</button>
+                <button class="mode-btn" data-mode="free">Free play</button>
+            </div>
+
+            <div class="lesson-list" id="lessonList"></div>
+            <h3 id="lessonTitle">Pick a lesson</h3>
+            <p id="lessonDesc">Choose a lesson above. The key you need to press will glow orange.</p>
+            <div class="progress" id="progressWrap"><div id="progressBar"></div></div>
+            <p id="lessonMsg"></p>
+            <div class="lesson-actions">
+                <button class="action-btn" id="listenBtn">▶ Listen</button>
+                <button class="action-btn" id="hintBtn" hidden>💡 Hint</button>
+                <button class="action-btn" id="restartBtn">↺ Restart</button>
+            </div>
+        </section>
+
+        <ul class="piano-keys">
+            <li class="key white" data-key="a" data-note="C4"><span>a</span></li>
+            <li class="key black" data-key="w" data-note="C#4"><span>w</span></li>
+            <li class="key white" data-key="s" data-note="D4"><span>s</span></li>
+            <li class="key black" data-key="e" data-note="D#4"><span>e</span></li>
+            <li class="key white" data-key="d" data-note="E4"><span>d</span></li>
+            <li class="key white" data-key="f" data-note="F4"><span>f</span></li>
+            <li class="key black" data-key="t" data-note="F#4"><span>t</span></li>
+            <li class="key white" data-key="g" data-note="G4"><span>g</span></li>
+            <li class="key black" data-key="y" data-note="G#4"><span>y</span></li>
+            <li class="key white" data-key="h" data-note="A4"><span>h</span></li>
+            <li class="key black" data-key="u" data-note="A#4"><span>u</span></li>
+            <li class="key white" data-key="j" data-note="B4"><span>j</span></li>
+            <li class="key white" data-key="k" data-note="C5"><span>k</span></li>
+            <li class="key black" data-key="o" data-note="C#5"><span>o</span></li>
+            <li class="key white" data-key="l" data-note="D5"><span>l</span></li>
+            <li class="key black" data-key="p" data-note="D#5"><span>p</span></li>
+            <li class="key white" data-key=";" data-note="E5"><span>;</span></li>
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
